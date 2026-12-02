@@ -1,0 +1,8 @@
+project: savantenvs/bao-hypervisor
+target: fuzz_vgicv3
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vgicv3/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vgicv3
+    libfuzzer: true

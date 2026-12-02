@@ -1,0 +1,8 @@
+project: savantenvs/bao-hypervisor
+target: trap_afl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/trap_afl/testsuite
+cmds:
+  - cmd: /mayhem/trap_afl @@
+    afl: true

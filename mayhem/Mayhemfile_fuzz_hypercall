@@ -1,0 +1,8 @@
+project: savantenvs/bao-hypervisor
+target: fuzz_hypercall
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hypercall/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_hypercall
+    libfuzzer: true
